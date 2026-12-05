@@ -66,9 +66,8 @@ class TCLTVCode(IntEnum):
     NUM_9 = 0x39
     NAV_UP = 0x59
     NAV_DOWN = 0x58
-    # A Google TV remote capture swaps Left and Right compared to older JP1 decodes.
-    NAV_LEFT = 0x57
-    NAV_RIGHT = 0x56
+    NAV_LEFT = 0x56
+    NAV_RIGHT = 0x57
     OK = 0xF4
     BACK = 0x27
     EXIT = 0x06
