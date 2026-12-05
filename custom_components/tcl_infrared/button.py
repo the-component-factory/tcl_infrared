@@ -86,6 +86,21 @@ BUTTONS: tuple[TclInfraredButtonEntityDescription, ...] = (
         key="tcl_channel", translation_key="tcl_channel", code=TCLTVCode.TCL_CHANNEL
     ),
     TclInfraredButtonEntityDescription(
+        key="brightness_up",
+        translation_key="brightness_up",
+        code=TCLTVCode.BRIGHTNESS_UP,
+    ),
+    TclInfraredButtonEntityDescription(
+        key="brightness_down",
+        translation_key="brightness_down",
+        code=TCLTVCode.BRIGHTNESS_DOWN,
+    ),
+    TclInfraredButtonEntityDescription(
+        key="picture_settings",
+        translation_key="picture_settings",
+        code=TCLTVCode.PICTURE_SETTINGS,
+    ),
+    TclInfraredButtonEntityDescription(
         key="input", translation_key="input", code=TCLTVCode.INPUT
     ),
     TclInfraredButtonEntityDescription(

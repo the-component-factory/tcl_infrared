@@ -10,7 +10,7 @@ A Home Assistant custom integration that controls a TCL TV through an infrared e
 ## Features
 
 - **Media player**: power, volume up and down, mute, and channel up and down (as next and previous track).
-- **Buttons**: one for each remote key. Power, Up, Down, Left, Right, OK, Back, Exit, Home, Menu, Settings, Info, Input, TV, Live TV, Number pad, Google Assistant, Shortcut, Netflix, Prime Video, YouTube, TCL Channel, and Number 0 to 9.
+- **Buttons**: one for each remote key. Power, Up, Down, Left, Right, OK, Back, Exit, Home, Menu, Settings, Info, Input, TV, Live TV, Number pad, Google Assistant, Shortcut, Netflix, Prime Video, YouTube, TCL Channel, Brightness up, Brightness down, Picture settings, and Number 0 to 9.
 
 ## Installation
 

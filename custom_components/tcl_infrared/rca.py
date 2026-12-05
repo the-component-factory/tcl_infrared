@@ -86,6 +86,9 @@ class TCLTVCode(IntEnum):
     PRIME_VIDEO = 0xC1
     YOUTUBE = 0xE2
     TCL_CHANNEL = 0xE3
+    BRIGHTNESS_UP = 0x94
+    BRIGHTNESS_DOWN = 0x91
+    PICTURE_SETTINGS = 0x95
 
     def to_command(self) -> RCACommand:
         """Build the RCA command for this code."""

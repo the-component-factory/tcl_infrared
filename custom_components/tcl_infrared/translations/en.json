@@ -25,6 +25,12 @@
       "back": {
         "name": "Back"
       },
+      "brightness_down": {
+        "name": "Brightness down"
+      },
+      "brightness_up": {
+        "name": "Brightness up"
+      },
       "down": {
         "name": "Down"
       },
@@ -87,6 +93,9 @@
       },
       "ok": {
         "name": "OK"
+      },
+      "picture_settings": {
+        "name": "Picture settings"
       },
       "power": {
         "name": "Power"
