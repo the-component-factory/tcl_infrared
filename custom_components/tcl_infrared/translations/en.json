@@ -43,11 +43,8 @@
       "exit": {
         "name": "Exit"
       },
-      "fast_forward_1c": {
-        "name": "Fast forward (0x1C)"
-      },
-      "fast_forward_d8": {
-        "name": "Fast forward (0xD8)"
+      "fast_forward": {
+        "name": "Fast forward"
       },
       "home": {
         "name": "Home"
@@ -109,23 +106,14 @@
       "picture_settings": {
         "name": "Picture settings"
       },
-      "play_15": {
-        "name": "Play (0x15)"
-      },
-      "play_pause_e8": {
-        "name": "Play/pause (0xE8)"
-      },
       "power": {
         "name": "Power"
       },
       "prime_video": {
         "name": "Prime Video"
       },
-      "rewind_00": {
-        "name": "Rewind (0x00)"
-      },
-      "rewind_1d": {
-        "name": "Rewind (0x1D)"
+      "rewind": {
+        "name": "Rewind"
       },
       "right": {
         "name": "Right"
@@ -135,12 +123,6 @@
       },
       "shortcut": {
         "name": "Shortcut"
-      },
-      "stop_1f": {
-        "name": "Stop (0x1F)"
-      },
-      "stop_e4": {
-        "name": "Stop (0xE4)"
       },
       "tcl_channel": {
         "name": "TCL Channel"

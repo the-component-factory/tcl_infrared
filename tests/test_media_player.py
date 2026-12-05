@@ -4,6 +4,8 @@ from typing import Any
 
 from homeassistant.components.media_player import (
     DOMAIN as MEDIA_PLAYER_DOMAIN,
+    SERVICE_MEDIA_PLAY,
+    SERVICE_MEDIA_STOP,
     SERVICE_TURN_OFF,
     SERVICE_TURN_ON,
     SERVICE_VOLUME_DOWN,
@@ -54,6 +56,8 @@ async def test_entities(
     [
         (SERVICE_TURN_ON, {}, TCLTVCode.POWER, MediaPlayerState.ON),
         (SERVICE_TURN_OFF, {}, TCLTVCode.POWER, MediaPlayerState.OFF),
+        (SERVICE_MEDIA_PLAY, {}, TCLTVCode.PLAY, MediaPlayerState.PLAYING),
+        (SERVICE_MEDIA_STOP, {}, TCLTVCode.STOP, MediaPlayerState.IDLE),
         (SERVICE_VOLUME_UP, {}, TCLTVCode.VOLUME_UP, STATE_UNKNOWN),
         (SERVICE_VOLUME_DOWN, {}, TCLTVCode.VOLUME_DOWN, STATE_UNKNOWN),
         (
@@ -93,7 +97,9 @@ async def test_actions(
     [
         (MediaPlayerState.ON, MediaPlayerState.ON),
         (MediaPlayerState.OFF, MediaPlayerState.OFF),
-        (MediaPlayerState.PLAYING, STATE_UNKNOWN),
+        (MediaPlayerState.PLAYING, MediaPlayerState.PLAYING),
+        (MediaPlayerState.IDLE, MediaPlayerState.IDLE),
+        (MediaPlayerState.PAUSED, STATE_UNKNOWN),
     ],
 )
 @pytest.mark.usefixtures("mock_infrared_emitter_entity")
