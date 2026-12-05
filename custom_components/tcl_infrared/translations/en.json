@@ -1,18 +1,18 @@
 {
   "config": {
     "abort": {
-      "already_configured": "A TCL TV is already set up with this infrared emitter.",
+      "already_configured": "A TCL device is already set up with this infrared emitter.",
       "no_infrared_emitters": "No infrared emitter entities found. Set up an infrared device first."
     },
     "step": {
       "user": {
-        "title": "Set up TCL TV",
-        "description": "Select the infrared emitter that points at your TCL TV.",
+        "title": "Set up a TCL device",
+        "description": "Select the infrared emitter that points at your TCL device. The integration supports TCL TVs.",
         "data": {
           "infrared_entity_id": "Infrared emitter"
         },
         "data_description": {
-          "infrared_entity_id": "The infrared emitter entity that sends the commands to the TV."
+          "infrared_entity_id": "The infrared emitter entity that sends the commands to the device."
         }
       }
     }
