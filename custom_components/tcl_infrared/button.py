@@ -26,6 +26,12 @@ BUTTONS: tuple[TclInfraredButtonEntityDescription, ...] = (
         key="power", translation_key="power", code=TCLTVCode.POWER
     ),
     TclInfraredButtonEntityDescription(
+        key="channel_up", translation_key="channel_up", code=TCLTVCode.CHANNEL_UP
+    ),
+    TclInfraredButtonEntityDescription(
+        key="channel_down", translation_key="channel_down", code=TCLTVCode.CHANNEL_DOWN
+    ),
+    TclInfraredButtonEntityDescription(
         key="up", translation_key="up", code=TCLTVCode.NAV_UP
     ),
     TclInfraredButtonEntityDescription(

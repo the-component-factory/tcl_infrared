@@ -31,6 +31,12 @@
       "brightness_up": {
         "name": "Brightness up"
       },
+      "channel_down": {
+        "name": "Channel down"
+      },
+      "channel_up": {
+        "name": "Channel up"
+      },
       "down": {
         "name": "Down"
       },
