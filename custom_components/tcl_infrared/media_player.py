@@ -39,8 +39,6 @@ class TclInfraredMediaPlayer(TclInfraredEntity, MediaPlayerEntity, RestoreEntity
         | MediaPlayerEntityFeature.TURN_OFF
         | MediaPlayerEntityFeature.VOLUME_STEP
         | MediaPlayerEntityFeature.VOLUME_MUTE
-        | MediaPlayerEntityFeature.NEXT_TRACK
-        | MediaPlayerEntityFeature.PREVIOUS_TRACK
     )
 
     def __init__(self, entry: ConfigEntry) -> None:
@@ -85,13 +83,3 @@ class TclInfraredMediaPlayer(TclInfraredEntity, MediaPlayerEntity, RestoreEntity
     async def async_mute_volume(self, mute: bool) -> None:
         """Send the mute code, which toggles mute."""
         await self._send_code(TCLTVCode.MUTE)
-
-    @override
-    async def async_media_next_track(self) -> None:
-        """Send the channel up code."""
-        await self._send_code(TCLTVCode.CHANNEL_UP)
-
-    @override
-    async def async_media_previous_track(self) -> None:
-        """Send the channel down code."""
-        await self._send_code(TCLTVCode.CHANNEL_DOWN)

@@ -4,8 +4,6 @@ from typing import Any
 
 from homeassistant.components.media_player import (
     DOMAIN as MEDIA_PLAYER_DOMAIN,
-    SERVICE_MEDIA_NEXT_TRACK,
-    SERVICE_MEDIA_PREVIOUS_TRACK,
     SERVICE_TURN_OFF,
     SERVICE_TURN_ON,
     SERVICE_VOLUME_DOWN,
@@ -64,8 +62,6 @@ async def test_entities(
             TCLTVCode.MUTE,
             STATE_UNKNOWN,
         ),
-        (SERVICE_MEDIA_NEXT_TRACK, {}, TCLTVCode.CHANNEL_UP, STATE_UNKNOWN),
-        (SERVICE_MEDIA_PREVIOUS_TRACK, {}, TCLTVCode.CHANNEL_DOWN, STATE_UNKNOWN),
     ],
 )
 @pytest.mark.usefixtures("init_integration")
