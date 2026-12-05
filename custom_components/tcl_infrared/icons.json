@@ -1,0 +1,123 @@
+{
+  "entity": {
+    "button": {
+      "assistant": {
+        "default": "mdi:microphone"
+      },
+      "back": {
+        "default": "mdi:keyboard-backspace"
+      },
+      "brightness_down": {
+        "default": "mdi:brightness-5"
+      },
+      "brightness_up": {
+        "default": "mdi:brightness-7"
+      },
+      "channel_down": {
+        "default": "mdi:menu-down"
+      },
+      "channel_up": {
+        "default": "mdi:menu-up"
+      },
+      "down": {
+        "default": "mdi:arrow-down"
+      },
+      "exit": {
+        "default": "mdi:exit-to-app"
+      },
+      "fast_forward": {
+        "default": "mdi:fast-forward"
+      },
+      "home": {
+        "default": "mdi:home"
+      },
+      "info": {
+        "default": "mdi:information-outline"
+      },
+      "input": {
+        "default": "mdi:import"
+      },
+      "left": {
+        "default": "mdi:arrow-left"
+      },
+      "live_tv": {
+        "default": "mdi:television-classic"
+      },
+      "menu": {
+        "default": "mdi:menu"
+      },
+      "netflix": {
+        "default": "mdi:movie-open"
+      },
+      "num_0": {
+        "default": "mdi:numeric-0"
+      },
+      "num_1": {
+        "default": "mdi:numeric-1"
+      },
+      "num_2": {
+        "default": "mdi:numeric-2"
+      },
+      "num_3": {
+        "default": "mdi:numeric-3"
+      },
+      "num_4": {
+        "default": "mdi:numeric-4"
+      },
+      "num_5": {
+        "default": "mdi:numeric-5"
+      },
+      "num_6": {
+        "default": "mdi:numeric-6"
+      },
+      "num_7": {
+        "default": "mdi:numeric-7"
+      },
+      "num_8": {
+        "default": "mdi:numeric-8"
+      },
+      "num_9": {
+        "default": "mdi:numeric-9"
+      },
+      "number_pad": {
+        "default": "mdi:dialpad"
+      },
+      "ok": {
+        "default": "mdi:check"
+      },
+      "picture_settings": {
+        "default": "mdi:image-edit-outline"
+      },
+      "power": {
+        "default": "mdi:power"
+      },
+      "prime_video": {
+        "default": "mdi:movie-play"
+      },
+      "rewind": {
+        "default": "mdi:rewind"
+      },
+      "right": {
+        "default": "mdi:arrow-right"
+      },
+      "settings": {
+        "default": "mdi:cog"
+      },
+      "shortcut": {
+        "default": "mdi:star"
+      },
+      "tcl_channel": {
+        "default": "mdi:television-play"
+      },
+      "tv": {
+        "default": "mdi:television"
+      },
+      "up": {
+        "default": "mdi:arrow-up"
+      },
+      "youtube": {
+        "default": "mdi:play-box"
+      }
+    }
+  }
+}
