@@ -92,6 +92,26 @@ class TCLTVCode(IntEnum):
     STOP = 0x1F
     FAST_FORWARD = 0x1C
     REWIND = 0x1D
+    # Key candidates from JP1 forum decodes. No test on a TV confirms them yet.
+    NEXT_53 = 0x53
+    PREVIOUS_BA = 0xBA
+    RED_00 = 0x00
+    GREEN_E8 = 0xE8
+    YELLOW_E4 = 0xE4
+    BLUE_D8 = 0xD8
+    SUBTITLE_80 = 0x80
+    LANGUAGE_DF = 0xDF
+    TEXT_1E = 0x1E
+    LIST_61 = 0x61
+    FAVORITE_05 = 0x05
+    RECORD_17 = 0x17
+    SLEEP_07 = 0x07
+    ECO_F0 = 0xF0
+    USB_02 = 0x02
+    SMART_TV_EA = 0xEA
+    TV_3A = 0x3A
+    THREE_D_98 = 0x98
+    PICTURE_MODE_12 = 0x12
 
     def to_command(self) -> RCACommand:
         """Build the RCA command for this code."""
