@@ -1,0 +1,22 @@
+{
+  "domain": "tcl_infrared",
+  "name": "TCL Infrared",
+  "categories": [
+    "media_entertainment.tv_streaming"
+  ],
+  "codeowners": [
+    "@joostlek"
+  ],
+  "config_flow": true,
+  "connectivity": [
+    "infrared"
+  ],
+  "dependencies": [
+    "infrared"
+  ],
+  "documentation": "https://github.com/the-component-factory/tcl_infrared",
+  "integration_type": "device",
+  "iot_class": "assumed_state",
+  "issue_tracker": "https://github.com/the-component-factory/tcl_infrared/issues",
+  "version": "0.1.0"
+}

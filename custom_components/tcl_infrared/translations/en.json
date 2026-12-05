@@ -1,0 +1,120 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "A TCL TV is already set up with this infrared emitter.",
+      "no_infrared_emitters": "No infrared emitter entities found. Set up an infrared device first."
+    },
+    "step": {
+      "user": {
+        "title": "Set up TCL TV",
+        "description": "Select the infrared emitter that points at your TCL TV.",
+        "data": {
+          "infrared_entity_id": "Infrared emitter"
+        },
+        "data_description": {
+          "infrared_entity_id": "The infrared emitter entity that sends the commands to the TV."
+        }
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "assistant": {
+        "name": "Google Assistant"
+      },
+      "back": {
+        "name": "Back"
+      },
+      "down": {
+        "name": "Down"
+      },
+      "exit": {
+        "name": "Exit"
+      },
+      "home": {
+        "name": "Home"
+      },
+      "info": {
+        "name": "Info"
+      },
+      "input": {
+        "name": "Input"
+      },
+      "left": {
+        "name": "Left"
+      },
+      "live_tv": {
+        "name": "Live TV"
+      },
+      "menu": {
+        "name": "Menu"
+      },
+      "netflix": {
+        "name": "Netflix"
+      },
+      "num_0": {
+        "name": "Number 0"
+      },
+      "num_1": {
+        "name": "Number 1"
+      },
+      "num_2": {
+        "name": "Number 2"
+      },
+      "num_3": {
+        "name": "Number 3"
+      },
+      "num_4": {
+        "name": "Number 4"
+      },
+      "num_5": {
+        "name": "Number 5"
+      },
+      "num_6": {
+        "name": "Number 6"
+      },
+      "num_7": {
+        "name": "Number 7"
+      },
+      "num_8": {
+        "name": "Number 8"
+      },
+      "num_9": {
+        "name": "Number 9"
+      },
+      "number_pad": {
+        "name": "Number pad"
+      },
+      "ok": {
+        "name": "OK"
+      },
+      "power": {
+        "name": "Power"
+      },
+      "prime_video": {
+        "name": "Prime Video"
+      },
+      "right": {
+        "name": "Right"
+      },
+      "settings": {
+        "name": "Settings"
+      },
+      "shortcut": {
+        "name": "Shortcut"
+      },
+      "tcl_channel": {
+        "name": "TCL Channel"
+      },
+      "tv": {
+        "name": "TV"
+      },
+      "up": {
+        "name": "Up"
+      },
+      "youtube": {
+        "name": "YouTube"
+      }
+    }
+  }
+}
