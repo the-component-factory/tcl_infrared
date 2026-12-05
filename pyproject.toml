@@ -1,7 +1,7 @@
 [project]
 name = "tcl_infrared"
 version = "0.0.0"
-description = "Home Assistant custom integration that controls TCL TVs through an infrared emitter."
+description = "Home Assistant custom integration that controls TCL devices through an infrared emitter."
 requires-python = ">=3.14.2"
 
 [dependency-groups]
