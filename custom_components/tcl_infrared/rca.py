@@ -89,16 +89,10 @@ class TCLTVCode(IntEnum):
     BRIGHTNESS_UP = 0x94
     BRIGHTNESS_DOWN = 0x91
     PICTURE_SETTINGS = 0x95
-    # Media key candidates. Two forum sources disagree on them, and no
-    # capture confirms them yet.
-    PLAY_PAUSE_E8 = 0xE8
-    STOP_E4 = 0xE4
-    FAST_FORWARD_D8 = 0xD8
-    REWIND_00 = 0x00
-    PLAY_15 = 0x15
-    STOP_1F = 0x1F
-    FAST_FORWARD_1C = 0x1C
-    REWIND_1D = 0x1D
+    PLAY = 0x15
+    STOP = 0x1F
+    FAST_FORWARD = 0x1C
+    REWIND = 0x1D
 
     def to_command(self) -> RCACommand:
         """Build the RCA command for this code."""

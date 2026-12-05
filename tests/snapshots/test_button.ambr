@@ -349,7 +349,7 @@
     'state': 'unknown',
   })
 # ---
-# name: test_entities[button.tcl_tv_fast_forward_0x1c-entry]
+# name: test_entities[button.tcl_tv_fast_forward-entry]
   EntityRegistryEntrySnapshot({
     'aliases': list([
       None,
@@ -363,7 +363,7 @@
     'disabled_by': None,
     'domain': 'button',
     'entity_category': None,
-    'entity_id': 'button.tcl_tv_fast_forward_0x1c',
+    'entity_id': 'button.tcl_tv_fast_forward',
     'has_entity_name': True,
     'hidden_by': None,
     'icon': None,
@@ -371,78 +371,28 @@
     'labels': set({
     }),
     'name': None,
-    'object_id_base': 'Fast forward (0x1C)',
+    'object_id_base': 'Fast forward',
     'options': dict({
     }),
     'original_device_class': None,
     'original_icon': None,
-    'original_name': 'Fast forward (0x1C)',
+    'original_name': 'Fast forward',
     'platform': 'tcl_infrared',
     'previous_unique_id': None,
     'suggested_object_id': None,
     'supported_features': 0,
-    'translation_key': 'fast_forward_1c',
-    'unique_id': '01JTEST0000000000000000000_fast_forward_1c',
+    'translation_key': 'fast_forward',
+    'unique_id': '01JTEST0000000000000000000_fast_forward',
     'unit_of_measurement': None,
   })
 # ---
-# name: test_entities[button.tcl_tv_fast_forward_0x1c-state]
+# name: test_entities[button.tcl_tv_fast_forward-state]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'TCL TV Fast forward (0x1C)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'TCL TV Fast forward',
     }),
     'context': <ANY>,
-    'entity_id': 'button.tcl_tv_fast_forward_0x1c',
-    'last_changed': <ANY>,
-    'last_reported': <ANY>,
-    'last_updated': <ANY>,
-    'state': 'unknown',
-  })
-# ---
-# name: test_entities[button.tcl_tv_fast_forward_0xd8-entry]
-  EntityRegistryEntrySnapshot({
-    'aliases': list([
-      None,
-    ]),
-    'area_id': None,
-    'capabilities': None,
-    'config_entry_id': <ANY>,
-    'config_subentry_id': None,
-    'device_class': None,
-    'device_id': <DeviceEntry identifiers=[('tcl_infrared', '01JTEST0000000000000000000')]>,
-    'disabled_by': None,
-    'domain': 'button',
-    'entity_category': None,
-    'entity_id': 'button.tcl_tv_fast_forward_0xd8',
-    'has_entity_name': True,
-    'hidden_by': None,
-    'icon': None,
-    'id': <ANY>,
-    'labels': set({
-    }),
-    'name': None,
-    'object_id_base': 'Fast forward (0xD8)',
-    'options': dict({
-    }),
-    'original_device_class': None,
-    'original_icon': None,
-    'original_name': 'Fast forward (0xD8)',
-    'platform': 'tcl_infrared',
-    'previous_unique_id': None,
-    'suggested_object_id': None,
-    'supported_features': 0,
-    'translation_key': 'fast_forward_d8',
-    'unique_id': '01JTEST0000000000000000000_fast_forward_d8',
-    'unit_of_measurement': None,
-  })
-# ---
-# name: test_entities[button.tcl_tv_fast_forward_0xd8-state]
-  StateSnapshot({
-    'attributes': ReadOnlyDict({
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'TCL TV Fast forward (0xD8)',
-    }),
-    'context': <ANY>,
-    'entity_id': 'button.tcl_tv_fast_forward_0xd8',
+    'entity_id': 'button.tcl_tv_fast_forward',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
@@ -1499,106 +1449,6 @@
     'state': 'unknown',
   })
 # ---
-# name: test_entities[button.tcl_tv_play_0x15-entry]
-  EntityRegistryEntrySnapshot({
-    'aliases': list([
-      None,
-    ]),
-    'area_id': None,
-    'capabilities': None,
-    'config_entry_id': <ANY>,
-    'config_subentry_id': None,
-    'device_class': None,
-    'device_id': <DeviceEntry identifiers=[('tcl_infrared', '01JTEST0000000000000000000')]>,
-    'disabled_by': None,
-    'domain': 'button',
-    'entity_category': None,
-    'entity_id': 'button.tcl_tv_play_0x15',
-    'has_entity_name': True,
-    'hidden_by': None,
-    'icon': None,
-    'id': <ANY>,
-    'labels': set({
-    }),
-    'name': None,
-    'object_id_base': 'Play (0x15)',
-    'options': dict({
-    }),
-    'original_device_class': None,
-    'original_icon': None,
-    'original_name': 'Play (0x15)',
-    'platform': 'tcl_infrared',
-    'previous_unique_id': None,
-    'suggested_object_id': None,
-    'supported_features': 0,
-    'translation_key': 'play_15',
-    'unique_id': '01JTEST0000000000000000000_play_15',
-    'unit_of_measurement': None,
-  })
-# ---
-# name: test_entities[button.tcl_tv_play_0x15-state]
-  StateSnapshot({
-    'attributes': ReadOnlyDict({
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'TCL TV Play (0x15)',
-    }),
-    'context': <ANY>,
-    'entity_id': 'button.tcl_tv_play_0x15',
-    'last_changed': <ANY>,
-    'last_reported': <ANY>,
-    'last_updated': <ANY>,
-    'state': 'unknown',
-  })
-# ---
-# name: test_entities[button.tcl_tv_play_pause_0xe8-entry]
-  EntityRegistryEntrySnapshot({
-    'aliases': list([
-      None,
-    ]),
-    'area_id': None,
-    'capabilities': None,
-    'config_entry_id': <ANY>,
-    'config_subentry_id': None,
-    'device_class': None,
-    'device_id': <DeviceEntry identifiers=[('tcl_infrared', '01JTEST0000000000000000000')]>,
-    'disabled_by': None,
-    'domain': 'button',
-    'entity_category': None,
-    'entity_id': 'button.tcl_tv_play_pause_0xe8',
-    'has_entity_name': True,
-    'hidden_by': None,
-    'icon': None,
-    'id': <ANY>,
-    'labels': set({
-    }),
-    'name': None,
-    'object_id_base': 'Play/pause (0xE8)',
-    'options': dict({
-    }),
-    'original_device_class': None,
-    'original_icon': None,
-    'original_name': 'Play/pause (0xE8)',
-    'platform': 'tcl_infrared',
-    'previous_unique_id': None,
-    'suggested_object_id': None,
-    'supported_features': 0,
-    'translation_key': 'play_pause_e8',
-    'unique_id': '01JTEST0000000000000000000_play_pause_e8',
-    'unit_of_measurement': None,
-  })
-# ---
-# name: test_entities[button.tcl_tv_play_pause_0xe8-state]
-  StateSnapshot({
-    'attributes': ReadOnlyDict({
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'TCL TV Play/pause (0xE8)',
-    }),
-    'context': <ANY>,
-    'entity_id': 'button.tcl_tv_play_pause_0xe8',
-    'last_changed': <ANY>,
-    'last_reported': <ANY>,
-    'last_updated': <ANY>,
-    'state': 'unknown',
-  })
-# ---
 # name: test_entities[button.tcl_tv_power-entry]
   EntityRegistryEntrySnapshot({
     'aliases': list([
@@ -1699,7 +1549,7 @@
     'state': 'unknown',
   })
 # ---
-# name: test_entities[button.tcl_tv_rewind_0x00-entry]
+# name: test_entities[button.tcl_tv_rewind-entry]
   EntityRegistryEntrySnapshot({
     'aliases': list([
       None,
@@ -1713,7 +1563,7 @@
     'disabled_by': None,
     'domain': 'button',
     'entity_category': None,
-    'entity_id': 'button.tcl_tv_rewind_0x00',
+    'entity_id': 'button.tcl_tv_rewind',
     'has_entity_name': True,
     'hidden_by': None,
     'icon': None,
@@ -1721,78 +1571,28 @@
     'labels': set({
     }),
     'name': None,
-    'object_id_base': 'Rewind (0x00)',
+    'object_id_base': 'Rewind',
     'options': dict({
     }),
     'original_device_class': None,
     'original_icon': None,
-    'original_name': 'Rewind (0x00)',
+    'original_name': 'Rewind',
     'platform': 'tcl_infrared',
     'previous_unique_id': None,
     'suggested_object_id': None,
     'supported_features': 0,
-    'translation_key': 'rewind_00',
-    'unique_id': '01JTEST0000000000000000000_rewind_00',
+    'translation_key': 'rewind',
+    'unique_id': '01JTEST0000000000000000000_rewind',
     'unit_of_measurement': None,
   })
 # ---
-# name: test_entities[button.tcl_tv_rewind_0x00-state]
+# name: test_entities[button.tcl_tv_rewind-state]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'TCL TV Rewind (0x00)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'TCL TV Rewind',
     }),
     'context': <ANY>,
-    'entity_id': 'button.tcl_tv_rewind_0x00',
-    'last_changed': <ANY>,
-    'last_reported': <ANY>,
-    'last_updated': <ANY>,
-    'state': 'unknown',
-  })
-# ---
-# name: test_entities[button.tcl_tv_rewind_0x1d-entry]
-  EntityRegistryEntrySnapshot({
-    'aliases': list([
-      None,
-    ]),
-    'area_id': None,
-    'capabilities': None,
-    'config_entry_id': <ANY>,
-    'config_subentry_id': None,
-    'device_class': None,
-    'device_id': <DeviceEntry identifiers=[('tcl_infrared', '01JTEST0000000000000000000')]>,
-    'disabled_by': None,
-    'domain': 'button',
-    'entity_category': None,
-    'entity_id': 'button.tcl_tv_rewind_0x1d',
-    'has_entity_name': True,
-    'hidden_by': None,
-    'icon': None,
-    'id': <ANY>,
-    'labels': set({
-    }),
-    'name': None,
-    'object_id_base': 'Rewind (0x1D)',
-    'options': dict({
-    }),
-    'original_device_class': None,
-    'original_icon': None,
-    'original_name': 'Rewind (0x1D)',
-    'platform': 'tcl_infrared',
-    'previous_unique_id': None,
-    'suggested_object_id': None,
-    'supported_features': 0,
-    'translation_key': 'rewind_1d',
-    'unique_id': '01JTEST0000000000000000000_rewind_1d',
-    'unit_of_measurement': None,
-  })
-# ---
-# name: test_entities[button.tcl_tv_rewind_0x1d-state]
-  StateSnapshot({
-    'attributes': ReadOnlyDict({
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'TCL TV Rewind (0x1D)',
-    }),
-    'context': <ANY>,
-    'entity_id': 'button.tcl_tv_rewind_0x1d',
+    'entity_id': 'button.tcl_tv_rewind',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
@@ -1943,106 +1743,6 @@
     }),
     'context': <ANY>,
     'entity_id': 'button.tcl_tv_shortcut',
-    'last_changed': <ANY>,
-    'last_reported': <ANY>,
-    'last_updated': <ANY>,
-    'state': 'unknown',
-  })
-# ---
-# name: test_entities[button.tcl_tv_stop_0x1f-entry]
-  EntityRegistryEntrySnapshot({
-    'aliases': list([
-      None,
-    ]),
-    'area_id': None,
-    'capabilities': None,
-    'config_entry_id': <ANY>,
-    'config_subentry_id': None,
-    'device_class': None,
-    'device_id': <DeviceEntry identifiers=[('tcl_infrared', '01JTEST0000000000000000000')]>,
-    'disabled_by': None,
-    'domain': 'button',
-    'entity_category': None,
-    'entity_id': 'button.tcl_tv_stop_0x1f',
-    'has_entity_name': True,
-    'hidden_by': None,
-    'icon': None,
-    'id': <ANY>,
-    'labels': set({
-    }),
-    'name': None,
-    'object_id_base': 'Stop (0x1F)',
-    'options': dict({
-    }),
-    'original_device_class': None,
-    'original_icon': None,
-    'original_name': 'Stop (0x1F)',
-    'platform': 'tcl_infrared',
-    'previous_unique_id': None,
-    'suggested_object_id': None,
-    'supported_features': 0,
-    'translation_key': 'stop_1f',
-    'unique_id': '01JTEST0000000000000000000_stop_1f',
-    'unit_of_measurement': None,
-  })
-# ---
-# name: test_entities[button.tcl_tv_stop_0x1f-state]
-  StateSnapshot({
-    'attributes': ReadOnlyDict({
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'TCL TV Stop (0x1F)',
-    }),
-    'context': <ANY>,
-    'entity_id': 'button.tcl_tv_stop_0x1f',
-    'last_changed': <ANY>,
-    'last_reported': <ANY>,
-    'last_updated': <ANY>,
-    'state': 'unknown',
-  })
-# ---
-# name: test_entities[button.tcl_tv_stop_0xe4-entry]
-  EntityRegistryEntrySnapshot({
-    'aliases': list([
-      None,
-    ]),
-    'area_id': None,
-    'capabilities': None,
-    'config_entry_id': <ANY>,
-    'config_subentry_id': None,
-    'device_class': None,
-    'device_id': <DeviceEntry identifiers=[('tcl_infrared', '01JTEST0000000000000000000')]>,
-    'disabled_by': None,
-    'domain': 'button',
-    'entity_category': None,
-    'entity_id': 'button.tcl_tv_stop_0xe4',
-    'has_entity_name': True,
-    'hidden_by': None,
-    'icon': None,
-    'id': <ANY>,
-    'labels': set({
-    }),
-    'name': None,
-    'object_id_base': 'Stop (0xE4)',
-    'options': dict({
-    }),
-    'original_device_class': None,
-    'original_icon': None,
-    'original_name': 'Stop (0xE4)',
-    'platform': 'tcl_infrared',
-    'previous_unique_id': None,
-    'suggested_object_id': None,
-    'supported_features': 0,
-    'translation_key': 'stop_e4',
-    'unique_id': '01JTEST0000000000000000000_stop_e4',
-    'unit_of_measurement': None,
-  })
-# ---
-# name: test_entities[button.tcl_tv_stop_0xe4-state]
-  StateSnapshot({
-    'attributes': ReadOnlyDict({
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'TCL TV Stop (0xE4)',
-    }),
-    'context': <ANY>,
-    'entity_id': 'button.tcl_tv_stop_0xe4',
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,

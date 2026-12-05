@@ -18,6 +18,13 @@ from .rca import TCLTVCode
 
 PARALLEL_UPDATES = 1
 
+RESTORED_STATES = (
+    MediaPlayerState.ON,
+    MediaPlayerState.OFF,
+    MediaPlayerState.PLAYING,
+    MediaPlayerState.IDLE,
+)
+
 
 async def async_setup_entry(
     hass: HomeAssistant,
@@ -39,6 +46,8 @@ class TclInfraredMediaPlayer(TclInfraredEntity, MediaPlayerEntity, RestoreEntity
         | MediaPlayerEntityFeature.TURN_OFF
         | MediaPlayerEntityFeature.VOLUME_STEP
         | MediaPlayerEntityFeature.VOLUME_MUTE
+        | MediaPlayerEntityFeature.PLAY
+        | MediaPlayerEntityFeature.STOP
     )
 
     def __init__(self, entry: ConfigEntry) -> None:
@@ -50,7 +59,7 @@ class TclInfraredMediaPlayer(TclInfraredEntity, MediaPlayerEntity, RestoreEntity
         """Restore the last assumed state."""
         await super().async_added_to_hass()
         if (last_state := await self.async_get_last_state()) is not None and (
-            last_state.state in (MediaPlayerState.ON, MediaPlayerState.OFF)
+            last_state.state in RESTORED_STATES
         ):
             self._attr_state = MediaPlayerState(last_state.state)
 
@@ -83,3 +92,19 @@ class TclInfraredMediaPlayer(TclInfraredEntity, MediaPlayerEntity, RestoreEntity
     async def async_mute_volume(self, mute: bool) -> None:
         """Send the mute code, which toggles mute."""
         await self._send_code(TCLTVCode.MUTE)
+
+    # Play and stop also leave OFF, so a stale state is corrected without
+    # sending the power toggle.
+    @override
+    async def async_media_play(self) -> None:
+        """Send the play code."""
+        await self._send_code(TCLTVCode.PLAY)
+        self._attr_state = MediaPlayerState.PLAYING
+        self.async_write_ha_state()
+
+    @override
+    async def async_media_stop(self) -> None:
+        """Send the stop code."""
+        await self._send_code(TCLTVCode.STOP)
+        self._attr_state = MediaPlayerState.IDLE
+        self.async_write_ha_state()

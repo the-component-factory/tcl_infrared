@@ -107,34 +107,12 @@ BUTTONS: tuple[TclInfraredButtonEntityDescription, ...] = (
         code=TCLTVCode.PICTURE_SETTINGS,
     ),
     TclInfraredButtonEntityDescription(
-        key="play_pause_e8",
-        translation_key="play_pause_e8",
-        code=TCLTVCode.PLAY_PAUSE_E8,
+        key="fast_forward",
+        translation_key="fast_forward",
+        code=TCLTVCode.FAST_FORWARD,
     ),
     TclInfraredButtonEntityDescription(
-        key="stop_e4", translation_key="stop_e4", code=TCLTVCode.STOP_E4
-    ),
-    TclInfraredButtonEntityDescription(
-        key="fast_forward_d8",
-        translation_key="fast_forward_d8",
-        code=TCLTVCode.FAST_FORWARD_D8,
-    ),
-    TclInfraredButtonEntityDescription(
-        key="rewind_00", translation_key="rewind_00", code=TCLTVCode.REWIND_00
-    ),
-    TclInfraredButtonEntityDescription(
-        key="play_15", translation_key="play_15", code=TCLTVCode.PLAY_15
-    ),
-    TclInfraredButtonEntityDescription(
-        key="stop_1f", translation_key="stop_1f", code=TCLTVCode.STOP_1F
-    ),
-    TclInfraredButtonEntityDescription(
-        key="fast_forward_1c",
-        translation_key="fast_forward_1c",
-        code=TCLTVCode.FAST_FORWARD_1C,
-    ),
-    TclInfraredButtonEntityDescription(
-        key="rewind_1d", translation_key="rewind_1d", code=TCLTVCode.REWIND_1D
+        key="rewind", translation_key="rewind", code=TCLTVCode.REWIND
     ),
     TclInfraredButtonEntityDescription(
         key="input", translation_key="input", code=TCLTVCode.INPUT
