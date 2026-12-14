@@ -7,7 +7,7 @@
       "back": {
         "default": "mdi:keyboard-backspace"
       },
-      "blue_d8": {
+      "blue": {
         "default": "mdi:circle"
       },
       "brightness_down": {
@@ -25,19 +25,13 @@
       "down": {
         "default": "mdi:arrow-down"
       },
-      "eco_f0": {
-        "default": "mdi:leaf"
-      },
       "exit": {
         "default": "mdi:exit-to-app"
       },
       "fast_forward": {
         "default": "mdi:fast-forward"
       },
-      "favorite_05": {
-        "default": "mdi:heart"
-      },
-      "green_e8": {
+      "green": {
         "default": "mdi:circle"
       },
       "home": {
@@ -49,13 +43,10 @@
       "input": {
         "default": "mdi:import"
       },
-      "language_df": {
-        "default": "mdi:translate"
-      },
       "left": {
         "default": "mdi:arrow-left"
       },
-      "list_61": {
+      "list": {
         "default": "mdi:format-list-bulleted"
       },
       "live_tv": {
@@ -66,9 +57,6 @@
       },
       "netflix": {
         "default": "mdi:movie-open"
-      },
-      "next_53": {
-        "default": "mdi:skip-next"
       },
       "num_0": {
         "default": "mdi:numeric-0"
@@ -106,25 +94,16 @@
       "ok": {
         "default": "mdi:check"
       },
-      "picture_mode_12": {
-        "default": "mdi:image-filter-hdr"
-      },
       "picture_settings": {
         "default": "mdi:image-edit-outline"
       },
       "power": {
         "default": "mdi:power"
       },
-      "previous_ba": {
-        "default": "mdi:skip-previous"
-      },
       "prime_video": {
         "default": "mdi:movie-play"
       },
-      "record_17": {
-        "default": "mdi:record-rec"
-      },
-      "red_00": {
+      "red": {
         "default": "mdi:circle"
       },
       "rewind": {
@@ -139,37 +118,25 @@
       "shortcut": {
         "default": "mdi:star"
       },
-      "sleep_07": {
-        "default": "mdi:sleep"
-      },
-      "smart_tv_ea": {
-        "default": "mdi:television-play"
-      },
-      "subtitle_80": {
+      "subtitle": {
         "default": "mdi:subtitles"
       },
       "tcl_channel": {
         "default": "mdi:television-play"
       },
-      "text_1e": {
+      "text": {
         "default": "mdi:text-box-outline"
       },
-      "three_d_98": {
-        "default": "mdi:rotate-3d-variant"
-      },
       "tv": {
-        "default": "mdi:television"
-      },
-      "tv_3a": {
         "default": "mdi:television"
       },
       "up": {
         "default": "mdi:arrow-up"
       },
-      "usb_02": {
+      "usb": {
         "default": "mdi:usb"
       },
-      "yellow_e4": {
+      "yellow": {
         "default": "mdi:circle"
       },
       "youtube": {

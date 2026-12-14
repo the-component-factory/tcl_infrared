@@ -25,8 +25,8 @@
       "back": {
         "name": "Back"
       },
-      "blue_d8": {
-        "name": "Blue (0xD8)"
+      "blue": {
+        "name": "Blue"
       },
       "brightness_down": {
         "name": "Brightness down"
@@ -43,20 +43,14 @@
       "down": {
         "name": "Down"
       },
-      "eco_f0": {
-        "name": "Eco (0xF0)"
-      },
       "exit": {
         "name": "Exit"
       },
       "fast_forward": {
         "name": "Fast forward"
       },
-      "favorite_05": {
-        "name": "Favorite (0x05)"
-      },
-      "green_e8": {
-        "name": "Green (0xE8)"
+      "green": {
+        "name": "Green"
       },
       "home": {
         "name": "Home"
@@ -67,14 +61,11 @@
       "input": {
         "name": "Input"
       },
-      "language_df": {
-        "name": "Language (0xDF)"
-      },
       "left": {
         "name": "Left"
       },
-      "list_61": {
-        "name": "List (0x61)"
+      "list": {
+        "name": "List"
       },
       "live_tv": {
         "name": "Live TV"
@@ -84,9 +75,6 @@
       },
       "netflix": {
         "name": "Netflix"
-      },
-      "next_53": {
-        "name": "Next (0x53)"
       },
       "num_0": {
         "name": "Number 0"
@@ -124,26 +112,17 @@
       "ok": {
         "name": "OK"
       },
-      "picture_mode_12": {
-        "name": "Picture mode (0x12)"
-      },
       "picture_settings": {
         "name": "Picture settings"
       },
       "power": {
         "name": "Power"
       },
-      "previous_ba": {
-        "name": "Previous (0xBA)"
-      },
       "prime_video": {
         "name": "Prime Video"
       },
-      "record_17": {
-        "name": "Record (0x17)"
-      },
-      "red_00": {
-        "name": "Red (0x00)"
+      "red": {
+        "name": "Red"
       },
       "rewind": {
         "name": "Rewind"
@@ -157,38 +136,26 @@
       "shortcut": {
         "name": "Shortcut"
       },
-      "sleep_07": {
-        "name": "Sleep (0x07)"
-      },
-      "smart_tv_ea": {
-        "name": "Smart TV (0xEA)"
-      },
-      "subtitle_80": {
-        "name": "Subtitle (0x80)"
+      "subtitle": {
+        "name": "Subtitle"
       },
       "tcl_channel": {
         "name": "TCL Channel"
       },
-      "text_1e": {
-        "name": "Text (0x1E)"
-      },
-      "three_d_98": {
-        "name": "3D (0x98)"
+      "text": {
+        "name": "Text"
       },
       "tv": {
         "name": "TV"
       },
-      "tv_3a": {
-        "name": "TV (0x3A)"
-      },
       "up": {
         "name": "Up"
       },
-      "usb_02": {
-        "name": "USB (0x02)"
+      "usb": {
+        "name": "USB"
       },
-      "yellow_e4": {
-        "name": "Yellow (0xE4)"
+      "yellow": {
+        "name": "Yellow"
       },
       "youtube": {
         "name": "YouTube"
