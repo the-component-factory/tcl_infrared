@@ -148,63 +148,28 @@ BUTTONS: tuple[TclInfraredButtonEntityDescription, ...] = (
         key="num_9", translation_key="num_9", code=TCLTVCode.NUM_9
     ),
     TclInfraredButtonEntityDescription(
-        key="next_53", translation_key="next_53", code=TCLTVCode.NEXT_53
+        key="red", translation_key="red", code=TCLTVCode.RED
     ),
     TclInfraredButtonEntityDescription(
-        key="previous_ba", translation_key="previous_ba", code=TCLTVCode.PREVIOUS_BA
+        key="green", translation_key="green", code=TCLTVCode.GREEN
     ),
     TclInfraredButtonEntityDescription(
-        key="red_00", translation_key="red_00", code=TCLTVCode.RED_00
+        key="yellow", translation_key="yellow", code=TCLTVCode.YELLOW
     ),
     TclInfraredButtonEntityDescription(
-        key="green_e8", translation_key="green_e8", code=TCLTVCode.GREEN_E8
+        key="blue", translation_key="blue", code=TCLTVCode.BLUE
     ),
     TclInfraredButtonEntityDescription(
-        key="yellow_e4", translation_key="yellow_e4", code=TCLTVCode.YELLOW_E4
+        key="subtitle", translation_key="subtitle", code=TCLTVCode.SUBTITLE
     ),
     TclInfraredButtonEntityDescription(
-        key="blue_d8", translation_key="blue_d8", code=TCLTVCode.BLUE_D8
+        key="text", translation_key="text", code=TCLTVCode.TEXT
     ),
     TclInfraredButtonEntityDescription(
-        key="subtitle_80", translation_key="subtitle_80", code=TCLTVCode.SUBTITLE_80
+        key="list", translation_key="list", code=TCLTVCode.LIST
     ),
     TclInfraredButtonEntityDescription(
-        key="language_df", translation_key="language_df", code=TCLTVCode.LANGUAGE_DF
-    ),
-    TclInfraredButtonEntityDescription(
-        key="text_1e", translation_key="text_1e", code=TCLTVCode.TEXT_1E
-    ),
-    TclInfraredButtonEntityDescription(
-        key="list_61", translation_key="list_61", code=TCLTVCode.LIST_61
-    ),
-    TclInfraredButtonEntityDescription(
-        key="favorite_05", translation_key="favorite_05", code=TCLTVCode.FAVORITE_05
-    ),
-    TclInfraredButtonEntityDescription(
-        key="record_17", translation_key="record_17", code=TCLTVCode.RECORD_17
-    ),
-    TclInfraredButtonEntityDescription(
-        key="sleep_07", translation_key="sleep_07", code=TCLTVCode.SLEEP_07
-    ),
-    TclInfraredButtonEntityDescription(
-        key="eco_f0", translation_key="eco_f0", code=TCLTVCode.ECO_F0
-    ),
-    TclInfraredButtonEntityDescription(
-        key="usb_02", translation_key="usb_02", code=TCLTVCode.USB_02
-    ),
-    TclInfraredButtonEntityDescription(
-        key="smart_tv_ea", translation_key="smart_tv_ea", code=TCLTVCode.SMART_TV_EA
-    ),
-    TclInfraredButtonEntityDescription(
-        key="tv_3a", translation_key="tv_3a", code=TCLTVCode.TV_3A
-    ),
-    TclInfraredButtonEntityDescription(
-        key="three_d_98", translation_key="three_d_98", code=TCLTVCode.THREE_D_98
-    ),
-    TclInfraredButtonEntityDescription(
-        key="picture_mode_12",
-        translation_key="picture_mode_12",
-        code=TCLTVCode.PICTURE_MODE_12,
+        key="usb", translation_key="usb", code=TCLTVCode.USB
     ),
 )
 
